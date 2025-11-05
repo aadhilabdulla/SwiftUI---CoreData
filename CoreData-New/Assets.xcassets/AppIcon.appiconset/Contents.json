@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "DBIcon.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "dbDark.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,6 +25,7 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "DBLight.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
